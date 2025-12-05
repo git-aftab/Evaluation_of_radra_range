@@ -41,7 +41,9 @@ The Radar Range Equation is a fundamental relation used in radar system design t
 ```
 
 <h3>Tabulation</h3>
-![WhatsApp Image 2025-12-05 at 12 02 30_a2caad5b](https://github.com/user-attachments/assets/f5d04c82-7f16-4e5f-ad67-e373f2012d4f)
+
+![RAdar recimg](https://github.com/user-attachments/assets/3797f105-66c2-4464-ad77-85881f5f6c07)
+
 
 
 <h3>Result</h3>
